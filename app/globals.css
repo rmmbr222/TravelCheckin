@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles for the CheckIn Dashboard */
+:root {
+  /* Default brand colors - can be overridden by brand analysis */
+  --brand-primary: #3B82F6;
+  --brand-secondary: #6B7280; 
+  --brand-accent: #10B981;
+  --brand-background: #FFFFFF;
+  --brand-text: #1F2937;
+  --brand-font-primary: 'Inter', system-ui, sans-serif;
+  --brand-font-secondary: 'Inter', system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    @apply antialiased;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white rounded-xl shadow-sm border border-gray-200;
+  }
+  
+  .btn-primary {
+    background-color: var(--brand-primary);
+    @apply text-white px-4 py-2 rounded-lg focus:ring-2 focus:ring-offset-2 transition-all duration-200;
+  }
+  
+  .btn-primary:hover {
+    filter: brightness(0.9);
+  }
+  
+  .btn-primary:focus {
+    box-shadow: 0 0 0 2px var(--brand-primary);
+  }
+  
+  .gradient-bg {
+    @apply bg-gradient-to-br from-blue-50 to-indigo-100;
+  }
+  
+  /* Brand-aware components */
+  .brand-primary {
+    background-color: var(--brand-primary) !important;
+  }
+  
+  .brand-secondary {
+    background-color: var(--brand-secondary) !important;
+  }
+  
+  .brand-accent {
+    background-color: var(--brand-accent) !important;
+  }
+  
+  .brand-text-primary {
+    color: var(--brand-primary) !important;
+  }
+  
+  .brand-text-secondary {
+    color: var(--brand-secondary) !important;
+  }
+  
+  .brand-text-accent {
+    color: var(--brand-accent) !important;
+  }
+  
+  .brand-border-primary {
+    border-color: var(--brand-primary) !important;
+  }
+  
+  .brand-gradient {
+    background: linear-gradient(135deg, var(--brand-primary), var(--brand-accent)) !important;
+  }
+  
+  .brand-font-primary {
+    font-family: var(--brand-font-primary) !important;
+  }
+  
+  .brand-font-secondary {
+    font-family: var(--brand-font-secondary) !important;
+  }
+}
